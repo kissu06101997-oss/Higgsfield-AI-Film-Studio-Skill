@@ -1,0 +1,16 @@
+{
+  "name": "higgsfield-film-studio",
+  "displayName": "Higgsfield AI Film Studio",
+  "version": "1.0.0",
+  "description": "Turn any agent into a full end-to-end AI movie production studio with 8 department agents, credit-saving 480p/asset-first guardrails, slop QC, 3D previs, and DaVinci post workflows.",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/kissu06101997-oss/Higgsfield-AI-Film-Studio-Skill",
+  "author": {
+    "name": "Higgsfield Film Studio Community"
+  },
+  "suggestedPrompts": [
+    "Set up a new AI short film project from this logline with credit budget and studio folders",
+    "Cast a lead character, generate 3-panel headless sheet, voice, and Video ID without wasting credits",
+    "Build a 30s multi-shot scene with shot list, 3D gray-box previs, 480p drafts, and slop QC"
+  ]
+}

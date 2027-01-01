@@ -1,0 +1,8 @@
+Shot,Clip_Bucket,Size_and_Angle,Lens,What_Happens,Line,Seconds,Elements_Tagged,Previs_Required,Status
+1,Clip_01,"Close-up, profile from left",50mm,"Hadi lies atop truck roof with rifle and cigarette; clicks scope dial","No line",3,"@char_rv1_hadi_v1, @prop_rv1_rifle_v1",No,READY
+2,Clip_01,"Wide, POV toward mountains",85mm,"Dust wall drifts toward camera; fast zoom into dust","No line",3,"@loc_rv1_minefield_v1",No,READY
+3,Clip_01,"Close-up, same left profile",50mm,"Hadi removes cigarette, taps earpiece with two fingers","""Here they come.""",3,"@char_rv1_hadi_v1, @prop_rv1_earpiece_v1",No,READY
+4,Clip_01,"Low ground angle inside dust",24mm,"One monster sprints past camera right out of dust; others follow","No line",4,"@loc_rv1_minefield_v1, @char_rv1_runner_v1",No,READY
+5,Clip_01,"Medium-wide, slow-mo front",35mm,"Monster leaps out of dust directly toward lens","No line",3,"@char_rv1_runner_v1",No,READY
+6,Clip_01,"Close-up, dynamic orbit + pullback",35mm,"Camera orbits Hadi as she locks aim and fires rifle","No line",3,"@char_rv1_hadi_v1, @prop_rv1_rifle_v1",No,READY
+7,Clip_01,"Close-up, high-speed impact",50mm,"Leaping monster struck mid-air by shot","No line",2,"@char_rv1_runner_v1",No,READY

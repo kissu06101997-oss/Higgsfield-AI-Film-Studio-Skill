@@ -1,0 +1,33 @@
+{
+  "project_name": "Untitled_Film",
+  "project_code": "PRJ1",
+  "aspect_ratio": "2.39:1",
+  "default_video_model": "HappyWan Prime",
+  "lut_file": "",
+  "elements": {
+    "characters": [
+      {
+        "id": "@char_prj1_lead_v1",
+        "name": "Lead",
+        "state": "base",
+        "voice_model": "Seed Audio 1.5",
+        "voice_prompt": "",
+        "sheet_4k_path": "Characters/Sheets/",
+        "video_id_path": "Characters/Video_ID/",
+        "approved": false
+      }
+    ],
+    "locations": [
+      {
+        "id": "@loc_prj1_main_v1",
+        "name": "Main Location",
+        "anchors": [],
+        "motivated_light_sources": [],
+        "back_view_id": "@loc_prj1_main_back_v1",
+        "consistency_test_8s_passed": false,
+        "approved": false
+      }
+    ],
+    "props": []
+  }
+}
